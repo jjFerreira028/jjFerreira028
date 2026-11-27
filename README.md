@@ -49,7 +49,7 @@ A análise dos dez perfis está no repositório [Benchmarking e Portfólio](http
 
 ## Projetos
 
-### [Benchmarking e Portfólio](https://github.com/jjFerreira028/Benchmarking-e-Portf-lio)
+### [Benchmarking e Portfólio (2026.1)](https://github.com/jjFerreira028/Benchmarking-e-Portf-lio)
 
 Projeto integrador sobre presença profissional no GitHub, com análise de referências e revisão do meu perfil.
 
