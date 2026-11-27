@@ -61,6 +61,9 @@ Projeto prático sobre Engenharia de Prompt e aplicações de Inteligência Arti
 
 Projeto acadêmico em grupo para praticar colaboração, controle de versão e uso do GitHub.
 
+### [DevDex — Portfólio acadêmico (2026.2)](https://github.com/jjFerreira028/portfolio-devdex)
+
+Portfólio de João Victor Mendes Ferreira, estudante de Análise e Desenvolvimento de Sistemas no UDF Centro Universitário.
 
 ## Objetivo
 
